@@ -36,12 +36,12 @@
 
   /* Imagens (troque aqui se mudar os arquivos) */
   --img-hero: url("https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=2000");
-  --img-costa: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjS-jeqSNGy_kijvpjfC_Ue1ATU9ChsnwjKvzEXF3_fg&s=10");
-  --img-floresta: url("assets/img/regioes/floresta-esquecida.jpg");
-  --img-vale: url("assets/img/regioes/vale-das-cinzas.jpg");
-  --img-montanhas: url("assets/img/regioes/montanhas-do-silencio.jpg");
-  --img-abismo: url("assets/img/regioes/abismo-verde.jpg");
-  --img-cidade: url("assets/img/regioes/cidade-dos-antigos.jpg");
+  --img-costa: url("https://images.unsplash.com/photo-1789758612877-fa37f9689a20?w=1200&q=80");
+  --img-floresta: url("https://images.unsplash.com/photo-1760705186476-f99676a9d8c9?w=1200&q=80");
+  --img-vale: url("https://images.unsplash.com/photo-1582721478779-0ae163c05a60?w=1200&q=80");
+  --img-montanhas: url("https://images.unsplash.com/photo-1765404538277-9fd5d4e8eaee?w=1200&q=80");
+  --img-cidade: url("https://images.unsplash.com/photo-1742804810673-48568800c6dd?w=1200&q=80");
+  --img-abismo: url("https://plus.unsplash.com/premium_photo-1731426208775-dc524c35855e?w=1200&q=80");
 }
 
 /* ---------- 2. RESET E BASE ---------- */
